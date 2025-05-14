@@ -12,6 +12,6 @@ For a deeper dive into how **TopLeaguesBot** works, visit our [Documentation](ht
 Want to run **TopLeaguesBot** on your own machine? Check out the [README](https://github.com/jesuuslopeez/TopLeaguesBot/blob/main/README.md) for step-by-step instructions on how to set up and deploy the bot. We’ll walk you through configuring the bot, getting your own API keys, and running it on your local machine.
 
 ## Devlog
-Follow the progress of **TopLeaguesBot** as it evolves! In the [Devlog](https://github.com/jesuuslopeez/TopLeaguesBot/wiki/_new#), you'll find insights into the development journey, challenges faced, and features added over time. It’s a great place to see how the bot is growing and to understand the decisions behind its development.
+Follow the progress of **TopLeaguesBot** as it evolves! In the [Devlog](https://github.com/jesuuslopeez/TopLeaguesBot/wiki/devlog), you'll find insights into the development journey, challenges faced, and features added over time. It’s a great place to see how the bot is growing and to understand the decisions behind its development.
 
 We hope you enjoy using **TopLeaguesBot**! Feel free to explore, suggest improvements, and share your experiences with the community. Let’s make this bot even better together!
